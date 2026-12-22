@@ -85,7 +85,7 @@ RUN pnpm --filter @he/shared build \
  && pnpm --filter @he/backend deploy --prod /build/deploy
 
 # ── Stage 3: runtime (distroless nonroot) ───────────────────────────────────
-FROM gcr.io/distroless/nodejs22-debian12:nonroot AS runtime
+FROM gcr.io/distroless/nodejs22-debian13:nonroot AS runtime
 
 WORKDIR /app
 

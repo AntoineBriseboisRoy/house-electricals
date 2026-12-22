@@ -3193,7 +3193,7 @@ Architecture pins:
    `vX.Y.Z` (on tagged releases).
 2. **The image is built by `packages/backend/Dockerfile`** — multi-stage:
    `frontend-builder` (Vite build) + `backend-builder` (TS compile + pnpm
-   deploy --prod) → `runtime` (distroless `nodejs22-debian12:nonroot`).
+   deploy --prod) → `runtime` (distroless `nodejs22-debian13:nonroot` (debian12 image frozen since 2026-02)).
    Backend deploy artifact lives at `/app/`; frontend dist at
    `/app/public/`.
 3. **PUBLIC_DIR env var** points the SPA route at the bundled frontend
